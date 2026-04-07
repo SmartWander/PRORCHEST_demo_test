@@ -5,8 +5,7 @@ from priority_guard import PriorityGuard
 class PipelineUnit:
     def __init__(self):
         self.store = []
-        self.counter = 1
-        self.guard = PriorityGuard()
+        
 
     def create_entry(self, title, priority):
         if not self.guard.validate(priority):
